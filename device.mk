@@ -8,9 +8,6 @@ BOARD_HAVE_BLUETOOTH_RTK_TV := true
 include hardware/realtek/rtkbt/rtkbt.mk
 
 ## Init
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/init-files/init.amlogic.wifi_buildin.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.amlogic.wifi_buildin.rc
-
 PRODUCT_PACKAGES += \
     init.amlogic.target.rc \
     init.amlogic.wifi_buildin.rc \
