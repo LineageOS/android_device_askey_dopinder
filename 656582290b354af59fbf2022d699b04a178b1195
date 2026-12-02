@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73548d42_fc478858",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2644
+      },
+      "writtenOn": "2026-12-02T20:04:18Z",
+      "side": 1,
+      "message": "fixes: build/make/core/Makefile:139: error: overriding commands for target\n`out/target/product/dopinder/vendor/etc/init/hw/\ninit.amlogic.wifi_buildin.rc\u0027, \npreviously defined at out/soong/installs-lineage_dopinder.mk:441750\n13:59:37 kati failed with: exit status 1",
+      "revId": "656582290b354af59fbf2022d699b04a178b1195",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
