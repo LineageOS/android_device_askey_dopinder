@@ -42,11 +42,6 @@ odm/etc/tvconfig/dtvkit/config.xml
 odm/etc/tvconfig/dtvkit/satellite.json
 odm/etc/tvconfig/tvconfig.conf
 
-## OEM Lock
-vendor/bin/hw/android.hardware.oemlock@1.0-service.droidlogic
-vendor/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc
-vendor/etc/vintf/manifest/android.hardware.oemlock@1.0-service.droidlogic.xml
-
 ## Playready
 vendor/bin/hw/android.hardware.drm@1.4-service.playready
 vendor/etc/init/android.hardware.drm@1.4-service.playready.rc
