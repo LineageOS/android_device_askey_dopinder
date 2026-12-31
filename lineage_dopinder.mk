@@ -18,6 +18,7 @@ $(call inherit-product, $(LOCAL_PATH)/device.mk)
 ## Device identifier. This must come after all inclusions
 PRODUCT_BRAND := Onn
 PRODUCT_DEVICE := dopinder
+PRODUCT_DEVICE_FOR_ATTESTATION := sti6140d360
 PRODUCT_GMS_CLIENTID_BASE := android-askey-tv
 PRODUCT_MANUFACTURER := askey
 PRODUCT_MODEL := sti6140d360
